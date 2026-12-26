@@ -111,13 +111,33 @@ a {
 
 .index a {
   display: grid;
-  grid-template-columns: 3.2rem 1fr auto;
+  grid-template-columns: 3.2rem 1fr auto auto;
   gap: 1rem;
   align-items: baseline;
   padding: 1.15rem 0.35rem 1.15rem 0;
   border-bottom: 1px solid var(--line);
   text-decoration: none;
   transition: background-color 0.15s ease, padding-left 0.15s ease;
+}
+
+.tag {
+  align-self: center;
+  padding: 0.18rem 0.45rem;
+  border: 1px solid var(--line);
+  font-family: "IBM Plex Mono", monospace;
+  font-size: 0.68rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+
+.tag.pendente {
+  color: var(--muted);
+}
+
+.tag.feito {
+  border-color: #8aaa90;
+  color: #2f5d3a;
 }
 
 .index a:hover,
@@ -189,7 +209,7 @@ a {
   }
 
   .index a {
-    grid-template-columns: 2.4rem 1fr;
+    grid-template-columns: 2.4rem 1fr auto;
   }
 
   .go {
